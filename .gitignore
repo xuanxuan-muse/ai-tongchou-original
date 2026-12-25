@@ -1,0 +1,28 @@
+# Secrets and runtime data — NEVER commit these
+server/owner-token.txt
+server/token.txt
+server/identity-key.txt
+server/group.db
+server/group.db-*
+server/uploads/
+server/tls/
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+
+# iOS / Xcode
+app/*.xcodeproj/
+app/Payload/
+*.ipa
+DerivedData/
+.build/
+*.xcuserstate
+xcuserdata/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

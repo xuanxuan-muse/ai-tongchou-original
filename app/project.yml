@@ -1,0 +1,40 @@
+name: MuseGroup
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  SWIFT_VERSION: "5.0"
+  TARGETED_DEVICE_FAMILY: "1,2"
+targets:
+  MuseGroup:
+    type: application
+    platform: iOS
+    sources:
+      - path: MuseGroup
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.aigroup
+      GENERATE_INFOPLIST_FILE: YES
+      DEVELOPMENT_LANGUAGE: zh-Hans
+      MARKETING_VERSION: "1.2.0"
+      CURRENT_PROJECT_VERSION: "9"
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      INFOPLIST_KEY_UILaunchStoryboardName: ""
+      INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+      INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait"
+      INFOPLIST_KEY_UIStatusBarStyle: "UIStatusBarStyleLightContent"
+    info:
+      path: MuseGroup/Info.plist
+      properties:
+        CFBundleDisplayName: AI 统筹
+        CFBundleDevelopmentRegion: zh-Hans
+        CFBundleLocalizations:
+          - zh-Hans
+          - en
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UIUserInterfaceStyle: Dark
+        NSMicrophoneUsageDescription: 发语音消息时需要使用麦克风 / Microphone is used for voice messages
+        UILaunchScreen:
+          UIColorName: LaunchBackground

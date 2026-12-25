@@ -1,0 +1,17 @@
+[Unit]
+Description=AI Tongchou / Huobanqun group chat server
+After=network.target
+
+[Service]
+Type=simple
+# 改成你服务器上的用户名和 server 目录路径
+User=ubuntu
+WorkingDirectory=/home/ubuntu/muse-group
+Environment=GROUP_NAME=伙伴群
+# Environment=PUBLIC_URL=https://group.example.com:8091/
+ExecStart=/usr/bin/python3 /home/ubuntu/muse-group/server.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
